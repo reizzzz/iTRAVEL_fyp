@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/popup_bg"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:text="Create Your Itinerary"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btn_ai_itinerary"
+        android:text="AI Itinerary"
+        style="@style/PopupButton"/>
+
+    <Button
+        android:id="@+id/btn_manual_create"
+        android:text="Manual Create"
+        style="@style/PopupButton.Secondary"/>
+
+    <ImageButton
+        android:id="@+id/btn_close"
+        android:src="@drawable/ic_close"
+        android:background="@null"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

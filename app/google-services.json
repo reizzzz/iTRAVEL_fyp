@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1060020579441",
+    "firebase_url": "https://smartjalan-c0e1e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smartjalan-c0e1e",
+    "storage_bucket": "smartjalan-c0e1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060020579441:android:3f243dded30f45910a7fd0",
+        "android_client_info": {
+          "package_name": "com.example.smartjalan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1060020579441-i009d5524e7ncgt1v2s40r1dcplkmep9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.smartjalan",
+            "certificate_hash": "c97dd9d7e8643c15639475932aec1d1260f02d52"
+          }
+        },
+        {
+          "client_id": "1060020579441-e7o8jmkifm4s0f6a47t146pg30ohl85q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa6L6SCvDH5bF6yuiTsi14XyoA4GOfX2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1060020579441-e7o8jmkifm4s0f6a47t146pg30ohl85q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

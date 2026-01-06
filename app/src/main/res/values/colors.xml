@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_main">#007BFF</color>
+    <color name="teal_700">#00897B</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="selector_nav_text">#8C1E6A</color>
+    <color name="selector_nav_icon">#2C1D7A</color>
+
+    <!-- 🆕 Added colors for NotificationFragment UI -->
+    <color name="light_gray">#DADADA</color>
+    <color name="dark_gray">#555555</color>
+    <color name="card_shadow">#33000000</color>
+    <color name="map_control_bg">#F5F5F5</color>
+    <color name="accent_orange">#FFA726</color>
+    <color name="accent_green">#66BB6A</color>
+    <color name="accent_purple">#AB47BC</color>
+    <color name="primary_blue">#2563EB</color>
+    <color name="primary_blue_dark">#1D4ED8</color>
+    <color name="white_transparent">#F2FFFFFF</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_400">#9CA3AF</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_900">#111827</color>
+    <color name="overlay_dark">#66000000</color>
+    <color name="app_background">#F2F6F8</color> <color name="mint_green">#4DB6AC</color>     <color name="text_dark">#2D3436</color>       <color name="text_grey">#636E72</color>       <color name="icon_grey">#B2BEC3</color>       <color name="card_white">#FFFFFF</color>
+
+
+
+    <!-- Optional gradient tones (if you later want gradients in cards or buttons) -->
+    <color name="gradient_start">#42A5F5</color>
+    <color name="gradient_end">#5C6BC0</color>
+</resources>
